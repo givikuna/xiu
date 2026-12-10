@@ -1,0 +1,10 @@
+# editors
+.vscode
+
+# devbox
+.devenv
+.direnv
+
+# gest
+aigest-*.xml
+repomix-*.xml
