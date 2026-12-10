@@ -1,0 +1,19 @@
+{
+  "projects": {
+    "some-project": {
+      "location": "~/Projects/some-project",
+      "editor": "vscode"
+    },
+    "no-editor-project": {
+      "location": "~/Projects/no-editor",
+      "editor": false
+    },
+    "docker-project": {
+      "location": "~/Projects/docker-app",
+      "hook-script": "docker compose up -d"
+    }
+  },
+  "config": {
+    "default-editor": "vscode"
+  }
+}
