@@ -25,7 +25,7 @@ library
     exposed-modules:
         Xiu.Config
         Xiu.Resolve
-        -- Xiu.Shells
+        Xiu.Shells
     build-depends:
         base       >= 4.16 && < 5,
         aeson      >= 2.0,
@@ -40,7 +40,21 @@ executable xiu
     hs-source-dirs:   app
     main-is:          Main.hs
     build-depends:
+        containers ^>=0.7,
         base                 >= 4.16 && < 5,
         optparse-applicative >= 0.17,
         text                 >= 2.0,
+        xiu
+
+test-suite xiu-test
+    import:           shared-settings
+    type:             exitcode-stdio-1.0
+    hs-source-dirs:   test
+    main-is:          Spec.hs
+    build-depends:
+        base       >= 4.16 && < 5,
+        aeson      >= 2.0,
+        bytestring >= 0.11,
+        containers >= 0.6,
+        text       >= 2.0,
         xiu

@@ -25,8 +25,8 @@ import           Xiu.Config
 data ResolvedProject = ResolvedProject
     { resName       :: Text
     , resLocation   :: Text
-    , resEditor     :: Text  -- Empty string "" when disabled or unset
-    , resHookScript :: Text  -- Empty string "" when unset
+    , resEditor     :: Text
+    , resHookScript :: Text
     } deriving (Show, Eq)
 
 instance ToJSON ResolvedProject where
